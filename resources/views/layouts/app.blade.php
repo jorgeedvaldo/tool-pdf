@@ -28,6 +28,11 @@
     gtag('config', 'G-24XTW9LKS1');
     </script>
 
+    <!-- Google AdSense -->
+    <meta name="google-adsense-account" content="ca-pub-2118765549976668">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2118765549976668"
+         crossorigin="anonymous"></script>
+
     <!-- Open Graph / Facebook / Twitter -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="@yield('title', __('messages.title'))" />
